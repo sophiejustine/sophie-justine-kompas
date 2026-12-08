@@ -1,0 +1,14 @@
+{
+  "name": "sophiejustine-business-kompas",
+  "owner": {
+    "name": "Sophie Justine"
+  },
+  "plugins": [
+    {
+      "name": "sj-business-kompas",
+      "source": "./plugins/sj-business-kompas",
+      "description": "Business Kompas: stel stap voor stap de documenten op die elke AI-sessie vertellen wie je bent, wat je verkoopt, aan wie en hoe je klinkt.",
+      "version": "1.0.0"
+    }
+  ]
+}
