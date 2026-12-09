@@ -2,7 +2,7 @@
 
 Stel stap voor stap de documenten op die elke AI-sessie vertellen wie je bent, wat je verkoopt, aan wie en hoe je klinkt.
 
-**Installeren:** Customize → Plugins → + Add → Add marketplace → Add from a repository. Plak `https://github.com/sophiejustine/business-kompas`, klik op Sync en daarna bij sj-business-kompas op Install.
+**Installeren:** Customize → Plugins → + Add → Add marketplace → Add from a repository. Plak `https://github.com/sophiejustine/sophie-justine-kompas`, klik op Sync en daarna bij sj-business-kompas op Install.
 
 **Altijd de nieuwste versie:** installeer je het Kompas via deze marketplace, dan krijg je elke verbetering aan de methode vanzelf binnen. Je hoeft niets opnieuw te downloaden of te uploaden.
 
