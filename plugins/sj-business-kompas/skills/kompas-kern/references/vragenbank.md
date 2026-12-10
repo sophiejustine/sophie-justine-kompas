@@ -10,12 +10,12 @@ Geen vragen. Neem het over uit haar documenten, zoals SKILL.md beschrijft, in ha
 
 ## 5. Waar ik nu sta
 
-Levert op: waar ze dit jaar naartoe werkt en waar ze zelf in groeit. Met het jaar erbij. AI gebruikt dit als achtergrond, niet als toetssteen.
+Levert op: haar koers, waar ze naartoe werkt, en waar ze zelf in groeit. AI gebruikt dit als achtergrond, niet als toetssteen.
 
-- Waar werk je dit jaar naartoe? Een thema, of hooguit drie dingen, en waaraan merk je dat het gelukt is?
+- Waar wil je naartoe met je bedrijf en je leven, en hoe ziet het er idealiter uit? Hoe ver kun je vooruit kijken?
 - Waar groei je zelf nu in? Wat vind je nog spannend?
 
-Goed antwoord: concreet en met het jaar erbij. Doelen in haar woorden: je maakt ze niet scherper en je vraagt niet of het de juiste doelen zijn. Alleen wat het hele jaar geldt: geen tijd, uren of dagritme, en geen stand van nu zoals een pauze of wat ze deze maand doet. Daar vraag je ook niet naar.
+Goed antwoord: twee of drie zinnen richting, in haar woorden. Een jaartal alleen als zij het zelf in jaren zegt. Je maakt het niet scherper en je vraagt niet of het de juiste richting is. Geen jaardoelen of omzetdoelen: die horen in haar jaarplan. Geen stand van zaken: geen tijd, uren of dagritme, en geen stand van nu zoals een pauze of wat ze deze maand doet. Daar vraag je ook niet naar.
 
 ## 6. Wat nu geldt
 
@@ -35,7 +35,7 @@ Geen vragen. Vaste tekst uit SKILL.md.
 
 ## Zo vraag je door
 
-- Haak in op de oogst of een document: "In je oogst staat dat je dit jaar vooral aan je productladder bouwt. Is dat nog steeds waar je naartoe werkt?"
+- Haak in op de oogst of een document: "In je oogst staat dat je toe wilt naar een bedrijf dat draait op je eigen producten. Is dat nog steeds waar je naartoe werkt?"
 - Wat al in de documenten, de oogst of het gesprek staat, vraag je niet nog een keer.
 - Is een doel of besluit vaag, vraag dan naar het laatste moment waarop het speelde: "Wanneer heb je voor het laatst nee gezegd tegen een klus? Wat was het?"
 - Is een antwoord ingesproken of rommelig, werk dan volgens losse-input.md.

@@ -15,6 +15,6 @@ Persoonlijk profiel, bedrijf & positionering, aanbodkaart, klantprofiel en tone 
 | Klantprofiel | klantprofiel.md | wie haar klant is, waar die vastloopt, wat die al probeerde, waar die naar verlangt, waarom en wanneer die koopt, hoe die praat en waar die zoekt, hoe ver die al is | @kompas-klantprofiel |
 | Tone of voice | tone-of-voice.md | hoe ze klinkt, haar zinnen en opbouw, woorden die ze wel gebruikt en wat ze nooit schrijft | @kompas-tone-of-voice |
 | Aanbodladder | aanbodladder.md | al haar aanbod op volgorde, per trede voor wie, prijs, bewustzijnsfase en de logische volgende stap | @kompas-aanbodladder |
-| Kompas-kern | BRAND.md | het bedrijf in het kort (een kopie uit de andere documenten), doelen en groei van dit jaar, besluiten die nu gelden, een overzicht van alle documenten met status, vaste regels voor AI | @kompas-kern |
+| Kompas-kern | BRAND.md | het bedrijf in het kort (een kopie uit de andere documenten), haar koers en waar ze in groeit, besluiten die nu gelden, een overzicht van alle documenten met status, vaste regels voor AI | @kompas-kern |
 
 Klantquotes en reacties gooi je nooit weg: niet iedereen heeft er een eigen database voor, en een paar horen altijd als basis in het kompas. Over haar werk in het algemeen horen ze in bedrijf & positionering, over één aanbod in de aanbodkaart. Kom je ze elders tegen, zet ze dan letterlijk in de oogst onder dat document.
