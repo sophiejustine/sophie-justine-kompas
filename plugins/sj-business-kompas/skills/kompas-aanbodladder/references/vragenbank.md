@@ -4,7 +4,7 @@ Per sectie: wat de sectie oplevert, de hoofdvragen en wat een goed antwoord beva
 
 ## Vooraf: jouw conceptvolgorde
 
-Geen vraag. Zet eerst zelf een conceptvolgorde neer uit wat je hebt: elk aanbod dat af is en te koop, plus haar weggever, van de eerste kennismaking tot het grootste aanbod. Zeg bij elke plek waarom je hem daar zet ("dit is het goedkoopst", "op je kaart staat dat dit de top is"). Leg hem voor als "ik denk dat het zo loopt, klopt dat?" en laat haar schuiven. Staat alles op hetzelfde niveau, zeg dat dan gewoon: dat is ook een uitkomst.
+Geen vraag. Zet eerst zelf een conceptvolgorde neer uit wat je hebt: elk aanbod dat af is en te koop, plus haar weggever, van de eerste kennismaking tot het grootste aanbod. Zeg bij elke plek waarom je hem daar zet ("dit is het goedkoopst", "op je kaart staat dat dit de top is"). Noem bij elke trede die geen aanbodkaart heeft, dat die alleen uit een ander document komt (zoals bedrijf & positionering of het klantprofiel), en vraag of dit aanbod nu echt te koop is. Leg hem voor als "ik denk dat het zo loopt, klopt dat?" en laat haar schuiven. Staat alles op hetzelfde niveau, zeg dat dan gewoon: dat is ook een uitkomst.
 
 ## 1. Mijn aanbod op volgorde
 
@@ -14,8 +14,9 @@ Levert op: per trede voor wie hij is, de prijs, de fase van de klant en de logis
 - Hoort je gratis weggever als eerste trede op de ladder, of laat je hem erbuiten?
 - Per trede waar het niet uit je documenten blijkt: voor wie is deze stap precies?
 - Wat heeft ze na deze trede bereikt, waardoor de volgende stap logisch voelt?
+- Heeft iemand deze volgende stap al eens gezet?
 
-Goed antwoord: een volgende stap met een reden ("na de templates weet ze hoe een klantreis werkt, maar heeft ze geen tijd om hem te bouwen"), niet alleen de naam van het volgende aanbod. Een trede mag naar meer dan één volgende stap leiden. Prijzen precies zoals op de aanbodkaart. Fases neem je alleen over uit sectie 7 van haar klantprofiel; daar vraag je niet naar. Staat een aanbod daar niet bij een fase, dan blijft de fase `Nog niet ingevuld.`
+Goed antwoord: een volgende stap met een reden ("na de templates weet ze hoe een klantreis werkt, maar heeft ze geen tijd om hem te bouwen"), niet alleen de naam van het volgende aanbod. Zette nog niemand die stap, dan schrijf je hem als bedoelde route en zeg je dat er nog niemand doorstroomde. Een trede mag naar meer dan één volgende stap leiden. Prijzen precies zoals op de aanbodkaart. Fases neem je alleen over uit sectie 7 van haar klantprofiel; daar vraag je niet naar. Staat een aanbod daar niet bij een fase, dan blijft de fase `Nog niet ingevuld.`
 
 ## 2. Hoe mijn klant de ladder op gaat
 
@@ -39,9 +40,10 @@ Goed antwoord: zij herkent de gaten. Ze hoeft ze niet op te lossen en je stelt g
 
 Levert op: aanbod in ontwikkeling als regel, zodat AI het kent maar het niet als trede gebruikt.
 
+- Staat dit plan nog? Vraag het per regel, ook voor wat uit haar documenten of het kompaslogboek komt.
 - Waar op de ladder komt het straks, als het af is?
 
-Goed antwoord: alleen de plek, geen prijs of datum die nog niet vaststaat.
+Goed antwoord: alleen wat zij bevestigt als plan dat nog staat, met alleen de plek, geen prijs of datum die nog niet vaststaat.
 
 ## Zo vraag je door
 

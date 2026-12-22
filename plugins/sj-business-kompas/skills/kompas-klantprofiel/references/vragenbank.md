@@ -69,7 +69,7 @@ Levert op: haar woorden en uitdrukkingen, de woorden uit het vak die ze niet geb
 - Welke woorden uit jouw vak gebruikt ze juist niet, of snapt ze niet?
 - Bij wie of waar klopt ze aan als ze vastzit, voordat ze bij jou komt?
 
-Goed antwoord: letterlijke zinnen van klanten, anoniem, nooit door jou bedacht. Zijn die er niet, dan blijft het leeg. Wat haar raakt, wat haar afstoot en hoe ze met de ondernemer communiceert, staat vaak al in haar materiaal. Ontbreekt het, vraag dan: "Bij welke zin van jou zei een klant: ja, dat is het?"
+Goed antwoord: letterlijke zinnen van klanten, anoniem, nooit door jou bedacht. Zijn die er niet, dan blijft het leeg. Klanttaal die al letterlijk in een eerdere sectie staat, herhaal je hier niet: zet hier de uitspraken die nog nergens staan en zeg in één zin dat haar sterkste zinnen bij de secties hierboven staan. Een zin uit haar materiaal die als klantstem klinkt maar geen klant of bron heeft, is geen klanttaal: vraag of hij blijft als haar eigen samenvatting, zonder aanhalingstekens. Wat haar raakt, wat haar afstoot en hoe ze met de ondernemer communiceert, staat vaak al in haar materiaal. Ontbreekt het, vraag dan: "Bij welke zin van jou zei een klant: ja, dat is het?"
 
 ## 7. Hoe ver mijn klant al is
 
@@ -77,11 +77,11 @@ Levert op: per bewustzijnsfase hoe ze haar klant herkent, wat die nodig heeft, w
 
 Leg de fases eerst in gewone woorden uit: ze weet nog niet dat er iets schuurt, ze kent het probleem, ze kent oplossingen, ze kent jou, ze staat op het punt te kopen.
 
-- Waar staan de meeste mensen die jou nu vinden?
+- Waar staan de meeste mensen die jou nu vinden? En welke fases wil je bewust gaan bereiken, als dat anders is?
 - Per fase die ze herkent: hoe herken je haar, wat heeft ze dan nodig, waar bereik je haar en welk aanbod past?
 - Welke fase neem je als standaard, als er niets anders is opgegeven?
 
-Goed antwoord: alleen fases die ze echt herkent; de rest mag leeg. Aanbod alleen bij naam en alleen wat af is.
+Goed antwoord: alleen fases die ze echt herkent; de rest mag leeg. Aanbod alleen bij naam en alleen wat af is. Heeft een fase nog geen aanbod dat af is, schrijf dan welk soort aanbod past en dat het er nog niet is ("een gratis weggever, die is er nu nog niet"), en zet het aanbod in ontwikkeling in de oogst voor de aanbodladder. Eén standaardfase is genoeg. Zegt ze zelf dat het per soort tekst verschilt, bijvoorbeeld mails aan leads tegenover content voor wie haar nog niet kent, leg dan per soort tekst een standaard vast onder Mijn standaardfase. Vraag daar niet uit jezelf naar.
 
 ## Zo vraag je door
 

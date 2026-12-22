@@ -10,7 +10,7 @@ Levert op: drie tot vijf persoonlijke waarden, met waar ze te zien zijn en waar 
 - Noem bij elke waarde een moment waarop iemand hem aan je had kunnen zien.
 - Wie of wat heeft je dat meegegeven?
 
-Goed antwoord: per waarde een eigen omschrijving, geen los woord. Een echte situatie waarin de waarde zichtbaar wordt, en de herkomst. Doorvragen kan op een moment waarop de waarde schuurde met iets anders.
+Goed antwoord: per waarde een eigen omschrijving, geen los woord. Een echte situatie waarin de waarde zichtbaar wordt, en de herkomst, verteld in de ik-vorm. Komt de waarde al uit haar materiaal, neem dan haar alinea's inhoudelijk volledig over en zet er geen vast zinnetje of patroon overheen. Doorvragen kan op een moment waarop de waarde schuurde met iets anders.
 
 ## 2. Mijn verhaal
 
@@ -61,7 +61,7 @@ Levert op: lessen en persoonlijke standpunten met de ervaring erachter. Standpun
 - Welke fout zou je nu niet meer maken?
 - Waar denk je, los van je vak, anders over dan de meeste mensen om je heen?
 
-Goed antwoord: elke les met de ervaring waaruit hij komt.
+Goed antwoord: elke les met de ervaring waaruit hij komt, en de les in haar woorden. Staat in haar materiaal wel de ervaring maar niet wat ze ervan geleerd heeft, schrijf de les dan niet zelf: vraag wat ze ervan geleerd heeft. Ook geen afrondingszin die je zelf bedenkt, zoals "Nu weet ik dat …".
 
 ## 7. Wat ik deel en wat privé blijft
 

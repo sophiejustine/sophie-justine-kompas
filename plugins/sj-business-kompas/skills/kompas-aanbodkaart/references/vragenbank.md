@@ -8,8 +8,9 @@ Geen sectie, wel het begin. Je wilt weten om welk aanbod het gaat. Staat het aan
 
 ## 1. Van welk probleem naar welk resultaat
 
-Levert op: voor wie dit aanbod is en voor wie niet, het probleem in haar situatie, en wat er na afloop anders is.
+Levert op: de eigen belofte van dit aanbod als die er is, voor wie dit aanbod is en voor wie niet, het probleem in haar situatie, en wat er na afloop anders is.
 
+- Heeft dit aanbod een eigen belofte of tagline, en waarom heet het zo? Staat die al in haar materiaal, citeer hem dan en vraag dit niet.
 - Voor wie is dit aanbod, en wat speelt er bij haar op het moment dat ze het nodig heeft?
 - Wat blijft er vastlopen zolang ze dit niet oplost?
 - Wat is er na afloop anders, in haar week of haar bedrijf, en hoe voelt dat voor haar?
@@ -45,7 +46,7 @@ Levert op: prijs, pakketten, voorwaarden, hoe iemand instapt en wat het aanbod w
 - Hoe stapt iemand in: direct kopen, eerst een gesprek, of via een andere route?
 - Waar legt je klant die prijs naast: wat kost het haar als ze het zelf doet of laat liggen?
 
-Goed antwoord: bedragen zoals zij ze geeft, met erbij of het inclusief of exclusief btw is. Voorwaarden met invulling, nooit alleen "in overleg". Kortingen en einddata alleen als ze echt bestaan.
+Goed antwoord: bedragen zoals zij ze geeft, met erbij of het inclusief of exclusief btw is. Voorwaarden met invulling, nooit alleen "in overleg", en bij meerdere onderwerpen per alinea een kort label vooraan, zoals "Extra uren.". Kortingen en einddata alleen als ze echt bestaan. Staat een feit al in Voorwaarden, Zo ben ik bereikbaar of Wat er niet in zit, dan zet je het daar kort als feit; bij Wat het waard is herhaal je het niet woord voor woord.
 
 ## 5. Waarom mijn klanten het geloven
 
@@ -73,7 +74,7 @@ Levert op: de bezwaren met haar antwoorden, en waarom juist deze vorm.
 - Wat houdt mensen tegen om ja te zeggen, en wat zeg jij dan terug?
 - Waarom is juist deze vorm de goede, en niet zelf doen, een cursus of iets goedkopers?
 
-Goed antwoord: het bezwaar in de woorden van de klant, het antwoord in haar woorden. Geen bezwaren die zij niet noemde. Wat een klant over haar hele bedrijf gelooft of moet gaan geloven, gaat naar de oogst voor het klantprofiel.
+Goed antwoord: het bezwaar in de woorden van de klant, het antwoord in haar woorden. Geen bezwaren die zij niet noemde. Staat een feit al in Voorwaarden, Zo ben ik bereikbaar of Wat er niet in zit, laat bij het bezwaar dan alleen haar antwoord staan of verwijs naar het kopje. Een bezwaar herhaalt geen voorwaarde woord voor woord. Wat een klant over haar hele bedrijf gelooft of moet gaan geloven, gaat naar de oogst voor het klantprofiel.
 
 ## Zo vraag je door
 

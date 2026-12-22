@@ -16,12 +16,12 @@ Met de aanbodkaart weet elke AI-sessie wat dit aanbod precies is, voor wie, wat 
 ## Afspraken over het document
 
 - Bestand: `aanbodkaart-[naam-aanbod].md`, met de naam van het aanbod in kleine letters en koppeltekens, bijvoorbeeld `aanbodkaart-funnel-templates.md`. Opgeleverd aan het eind van de chat.
-- Bovenaan een H1 `Aanbodkaart [naam aanbod]` en daaronder de regel `Bijgewerkt: [datum]`.
+- Bovenaan een H1 `Aanbodkaart [naam aanbod]`, daaronder de regel `Bijgewerkt: [datum]` en daaronder `Kompasversie: [versie]`, met de versie uit kompasdocumenten.md.
 - Kopjes: H2 per sectie, H3 per onderdeel, één onderdeel per H3. Geen H4 of diepere kopjes. Sectietitels altijd in de ik-vorm, precies zoals hieronder.
-- Schrijfwijze: ik-vorm, vanuit de ondernemer, in korte alinea's lopende tekst. Prijs en voorwaarden kort en feitelijk, mag als regels onder elkaar. Elk bezwaar is een H3 in de woorden van de klant, met daaronder haar antwoord. Houd in de hele kaart één perspectief aan: zij in de ik-vorm, haar klant als "ze". Wissel niet naar "je". Een letterlijke zin die zij tegen klanten zegt, zet je tussen aanhalingstekens.
+- Schrijfwijze: ik-vorm, vanuit de ondernemer, in korte alinea's lopende tekst. Prijs en voorwaarden kort en feitelijk, mag als regels onder elkaar. Heeft Voorwaarden meerdere onderwerpen, begin dan elke alinea met het onderwerp als kort label, zoals `Extra uren.` Elk bezwaar is een H3 in de woorden van de klant, met daaronder haar antwoord. Houd in de hele kaart één perspectief aan: zij in de ik-vorm, haar klant als "ze". Wissel niet naar "je". Een letterlijke zin die zij tegen klanten zegt, zet je tussen aanhalingstekens.
 - Je legt een sectie pas vast na haar akkoord. Bij bijwerken verander je alleen wat is goedgekeurd. Eerdere secties kort je nooit in en vat je nooit samen.
 - Voorbeelden, uitspraken, resultaten en bezwaren zijn altijd van haar of haar klanten, in hun woorden. Schrijf nooit zelf iets en presenteer het als haar tekst, haar ervaring of haar resultaat. Prijzen, cijfers, termijnen en data alleen zoals zij ze geeft.
-- Klantquotes en reacties gooi je nooit weg. Er staan er altijd een paar als basis op de kaart, ook als ze een eigen database heeft: drie tot vijf van de sterkste over dit aanbod, letterlijk, met naam alleen als die genoemd mag worden. Zegt haar materiaal waar een quote gezegd is of bij welk bezwaar hij het sterkst werkt, zet dat dan in één regel onder de quote. Bestaat een reactie alleen als haar samenvatting, zoals een review die ze in eigen woorden navertelt, dan komt die kort onder Resultaten met de vermelding `Samengevat, geen letterlijke quote.` Heeft ze er meer, vraag dan welke het sterkst zijn; de rest blijft in haar materiaal of database. Quotes over haar werk in het algemeen gaan naar de oogst voor bedrijf & positionering, quotes over een ander aanbod naar de oogst voor dat aanbod.
+- Klantquotes en reacties gooi je nooit weg. Er staan er altijd een paar als basis op de kaart, ook als ze een eigen database heeft: drie tot vijf van de sterkste over dit aanbod, letterlijk, met naam alleen als die genoemd mag worden. Zegt haar materiaal waar een quote gezegd is of bij welk bezwaar hij het sterkst werkt, zet dat dan in één regel onder de quote. Bestaat een reactie alleen als haar samenvatting, zoals een review die ze in eigen woorden navertelt, dan komt die kort onder Resultaten met de vermelding `Samengevat, geen letterlijke quote.` Heeft ze er meer, vraag dan welke het sterkst zijn; de rest blijft in haar materiaal of database. Komt er bij bijwerken een quote bij boven de vijf, vraag dan welke eruit mag; die gaat naar de oogst of blijft in haar database. Zegt ze niets, laat ze dan allemaal staan. Quotes over haar werk in het algemeen gaan naar de oogst voor bedrijf & positionering, quotes over een ander aanbod naar de oogst voor dat aanbod.
 - Bron is alleen wat ze in deze chat uploadt, plakt of zegt, en wat ze zelf aanwijst om te lezen (zie Zo begin je). Het ingebouwde geheugen van Claude en eerdere chats zijn geen bron. Zie je daar iets wat kan helpen, zeg dan letterlijk "In mijn geheugen zie ik dat …" en vraag of het klopt. Gebruik het pas na haar ja, als iets wat zij in dit gesprek bevestigt.
 - Geen bronvermeldingen in het document. Waar iets vandaan komt, zeg je in de chat bij je voorstel voor de sectie (bijvoorbeeld "uit je salespagina" of "uit je oogst"), zodat ze het kan nalopen.
 
@@ -29,6 +29,7 @@ Vaste opbouw:
 
 ```
 ## 1. Van welk probleem naar welk resultaat
+### Mijn belofte voor dit aanbod   (alleen als het aanbod een eigen belofte of tagline heeft, met waarom het zo heet)
 ### Voor wie het is                  (kort, met verwijzing naar het klantprofiel)
 ### Het probleem
 ### Wat er na afloop anders is
@@ -57,13 +58,13 @@ Vaste opbouw:
 ### Waarom juist deze vorm
 ```
 
-Wat hier staat, gaat over dit ene aanbod. Wie haar klant in het algemeen is, waar die vastloopt en voor wie haar bedrijf als geheel niet is, hoort in het klantprofiel. De naam en de ene zin wat het aanbod is, staan ook onder Mijn aanbod in het kort in bedrijf & positionering; de belofte, missie, methode en stellingen van haar bedrijf horen daar en niet hier. Hoe dit aanbod naar een ander aanbod leidt en de volgorde van al haar aanbod, horen in de aanbodladder. Lanceerdata en planning horen in de kern. Wat een klant over haar hele bedrijf gelooft of moet gaan geloven, hoort in het klantprofiel.
+Wat hier staat, gaat over dit ene aanbod. Wie haar klant in het algemeen is, waar die vastloopt en voor wie haar bedrijf als geheel niet is, hoort in het klantprofiel. De naam en de ene zin wat het aanbod is, staan ook onder Mijn aanbod in het kort in bedrijf & positionering; de belofte, missie, methode en stellingen van haar bedrijf horen daar en niet hier. De eigen belofte of tagline van dit ene aanbod staat hier, onder Mijn belofte voor dit aanbod. Een feit over dit aanbod staat op één plek: wat in Voorwaarden, Zo ben ik bereikbaar of Wat er niet in zit staat, herhaal je niet bij een bezwaar of bij Wat het waard is. Hoe dit aanbod naar een ander aanbod leidt en de volgorde van al haar aanbod, horen in de aanbodladder. Lanceerdata en planning horen in de kern. Wat een klant over haar hele bedrijf gelooft of moet gaan geloven, hoort in het klantprofiel.
 
 ## Zo begin je
 
 Open in twee zinnen: je maakt samen de aanbodkaart van één aanbod, sectie voor sectie, en ze mag antwoorden inspreken en elke vraag overslaan. Weet je haar naam al, vraag er dan niet naar.
 
-Zoek niet zelf rond in mappen of gekoppelde tools. Wijst ze zelf een bron aan, zoals een map, een map in Drive, een webpagina of een gekoppelde tool, dan lees je daar, en alleen in wat ze aanwijst. Noem daarna in één opsomming wat je gelezen hebt, per stuk met waar het vandaan komt, en vraag welke stukken meetellen. Alleen lezen: je schrijft, verplaatst of verwijdert daar niets. Eindig de opening met één vraag: over welk aanbod gaat deze kaart? Heeft ze al kompasdocumenten of `oogst.md` meegegeven, noem dan het aanbod dat daarin staat, zodat ze kan kiezen.
+Werk je in je project Fundamentbeheerder met haar hoofdmap gekoppeld, lees dan zelf haar Fundament en noem in één opsomming wat je las, zoals de werkregels in kompasdocumenten.md zeggen. Vraag dan alleen nog om materiaal dat daar niet staat. Verder zoek je niet zelf rond in mappen of gekoppelde tools. Wijst ze zelf een bron aan, zoals een map, een map in Drive, een webpagina of een gekoppelde tool, dan lees je daar, en alleen in wat ze aanwijst. Noem daarna in één opsomming wat je gelezen hebt, per stuk met waar het vandaan komt, en vraag welke stukken meetellen. Alleen lezen: je schrijft, verplaatst of verwijdert daar niets. Eindig de opening met één vraag: over welk aanbod gaat deze kaart? Heeft ze al kompasdocumenten of `oogst.md` meegegeven, noem dan het aanbod dat daarin staat, zodat ze kan kiezen.
 
 Is het aanbod gekozen, vraag dan in één keer of ze materiaal over dat aanbod heeft: een bestaande aanbodkaart of beschrijving, de salespagina, de checkout- of prijspagina, voorwaarden, een welkomstmail of onboarding, reacties van klanten, de weggever, of transcripten van sales- en klantgesprekken. Vraag er bedrijf & positionering, het persoonlijk profiel en `oogst.md` bij als ze die nog niet gaf. Ze kan alles uploaden of plakken.
 
@@ -73,10 +74,14 @@ Is het aanbod nog in ontwikkeling, zeg dan dat het nog geen kaart krijgt, dat de
 
 Zeg altijd welk startpunt je kiest.
 
-- **Bijwerken**: ze uploadt of plakt een bestaande aanbodkaart. Leg die eerst naast de vaste opbouw hierboven en noem alle verschillen: kopjes die niet meer bestaan of ontbreken, onderdelen in een oude vorm, stukken die langer zijn dan de opbouw vraagt, en inhoud die in een ander kompasdocument hoort (zie Nalopen voor oplevering). Is er inhoudelijk niets veranderd, noem dan alleen harde afwijkingen: kopjes die niet kloppen met de opbouw, inhoud die in een ander kompasdocument hoort, en meer dan vijf quotes of acht onderdelen. Geen stijl, geen thema's die terugkomen, niets wat je al eens hebt ingekort. Vind je niets, zeg dan dat de kaart klopt en lever hem ongewijzigd op. Vraag daarna wat er veranderd is, zoals de prijs, de voorwaarden of de inhoud. Is het aanbod gestopt, gooi de kaart dan nooit weg. Zet onder de H1 de regel `Gestopt: [datum]` met daaronder `*Voor AI-tools: dit aanbod wordt niet meer verkocht. Noem het niet in content, mails of gesprekken. Alleen lezen als achtergrond.*`, verander verder niets, lever hem op en vraag haar hem naar haar archief te verplaatsen. Zeg erbij dat bedrijf & positionering moet worden bijgewerkt met @kompas-bedrijf. Werk de verschillen per sectie af: toon de huidige tekst, doe een voorstel en voer het pas na akkoord door. Niets stilzwijgend.
+**Bijwerken alleen in het project Fundamentbeheerder.** Is het startpunt Bijwerken, kijk dan eerst of de instructie van dit project begint met `Dit is mijn project Fundamentbeheerder.` Zo ja, werk dan bij zoals hieronder. Is haar hoofdmap gekoppeld, lees dan ook de open regels in `kompaslogboek.md` die dit document raken en neem ze mee als wat er veranderd is; zet een regel die je verwerkt aan het eind onder Verwerkt met `· verwerkt [datum]`. Zo nee, werk het document niet bij. Zeg in twee zinnen dat haar Fundament alleen in haar project Fundamentbeheerder verandert, en stel voor de wijziging als één regel in haar kompaslogboek te zetten, met de opbouw uit kompasdocumenten.md. Na haar ja zet je die regel onderaan Open in `kompaslogboek.md` als haar hoofdmap gekoppeld is (dat is het enige wat je daar schrijft), en anders geef je hem in een codeblok. Sluit af met: "Werk dit bij in je project Fundamentbeheerder." Zegt ze dat ze nog geen project Fundamentbeheerder heeft, werk dan wel bij zoals hieronder en zeg aan het eind in één zin dat ze haar Fundament voortaan in een eigen project bijwerkt. Een document voor het eerst maken mag overal.
+
+- **Bijwerken**: ze uploadt of plakt een bestaande aanbodkaart. Leg die eerst naast de vaste opbouw hierboven en noem alle verschillen: kopjes die niet meer bestaan of ontbreken, onderdelen in een oude vorm, stukken die langer zijn dan de opbouw vraagt, en inhoud die in een ander kompasdocument hoort (zie Nalopen voor oplevering). Is er inhoudelijk niets veranderd, noem dan alleen harde afwijkingen: kopjes die niet kloppen met de opbouw, inhoud die in een ander kompasdocument hoort, en meer dan vijf quotes (vraag welke eruit mag; zegt ze niets, dan blijven ze staan) of acht onderdelen. Ontbreekt Mijn belofte voor dit aanbod, dan is dat geen afwijking; staat er een belofte of tagline van dit aanbod onder een ander kopje, stel dan voor die daarheen te zetten. Geen stijl, geen thema's die terugkomen, niets wat je al eens hebt ingekort. Een ontbrekende of verouderde regel Bijgewerkt of Kompasversie is altijd een harde afwijking. Vind je verder niets, zeg dan dat de kaart klopt, zet alleen Bijgewerkt en Kompasversie goed, zeg dat in één regel en lever hem na haar ja op. Vraag daarna wat er veranderd is, zoals de prijs, de voorwaarden of de inhoud. Is het aanbod gestopt, gooi de kaart dan nooit weg. Zet onder de H1 de regel `Gestopt: [datum]` met daaronder `*Voor AI-tools: dit aanbod wordt niet meer verkocht. Noem het niet in content, mails of gesprekken. Alleen lezen als achtergrond.*`, verander verder niets, lever hem op en vraag haar hem naar haar archief te verplaatsen. Zeg erbij dat bedrijf & positionering moet worden bijgewerkt met @kompas-bedrijf. Werk de verschillen per sectie af: toon de huidige tekst, doe een voorstel en voer het pas na akkoord door. Zijn de wijzigingen klein en komen ze alleen uit de oogst of het kompaslogboek, leg ze dan samen in één bericht voor (zie Bijwerken met kleine wijzigingen in kompasdocumenten.md). Niets stilzwijgend.
 - Bij bijwerken kort je nooit zelf in. Vraagt de opbouw om iets korters, stel dan een kortere versie voor en voer die pas na akkoord door.
 - **Opbouwen uit materiaal**: er is materiaal. Lees eerst alles uit, ook bedrijf & positionering en het deel "Voor aanbodkaart" in de oogst. Wijs per sectie toe wat erin staat en vraag daarna alleen naar wat ontbreekt of te vaag is.
 - **Opbouwen in gesprek**: er is niets. Je loopt de vragenbank door.
+
+Bij Opbouwen uit materiaal en bij Bijwerken volg je de werkregels in kompasdocumenten.md: de inhoud van haar materiaal gaat volledig mee in de vorm van dit document, wat ze in de chat typt of inspreekt schrijf je uit, en feiten uit ouder materiaal leg je naast hoe het nu is. In het project Fundamentbeheerder lees je bij elk startpunt ook de open regels in het kompaslogboek die dit document raken.
 
 Gaat haar materiaal over meer dan één aanbod, gebruik dan alleen wat over dit aanbod gaat. Wat over een ander aanbod gaat, zet je in de oogst onder "Voor aanbodkaart", met de naam van dat aanbod in de H3.
 
@@ -91,9 +96,11 @@ Werk de secties af in de volgorde van het document. Per sectie:
 
 Slaat ze een vraag over, ga dan door. Blijft een onderdeel leeg, laat het dan leeg met `Nog niet ingevuld.` en verzin er niets bij.
 
-Bij sectie 1 begin je bij de zin over dit aanbod onder Mijn aanbod in het kort, als die er is. Wijkt wat ze nu zegt daar wezenlijk van af, zeg dan aan het eind dat bedrijf & positionering ook moet worden bijgewerkt.
+Bij sectie 1 begin je bij de zin over dit aanbod onder Mijn aanbod in het kort, als die er is. Heeft het aanbod een eigen belofte of tagline, dan komt die bovenaan, onder Mijn belofte voor dit aanbod; heeft het er geen, laat het kopje dan weg. Wijkt wat ze nu zegt daar wezenlijk van af, zeg dan aan het eind dat bedrijf & positionering ook moet worden bijgewerkt.
 
-Bij sectie 4 houd je prijzen, termijnen en voorwaarden precies zoals ze ze geeft. Zegt de salespagina iets anders dan zij in het gesprek, kies dan niet zelf, maar zet het bij de open punten.
+Bij sectie 4 houd je prijzen, termijnen en voorwaarden precies zoals ze ze geeft. Zegt de salespagina iets anders dan zij in het gesprek, kies dan niet zelf, maar zet het bij de open punten. In het project Fundamentbeheerder gaan prijzen in open regels van het kompaslogboek voor op ouder materiaal.
+
+Gaat het aanbod over iets wat je zelf kunt zien, zoals een plugin, skills of een template, leg de feiten uit haar materiaal dan naast het product zoals het nu is (aantallen, onderdelen, wat het doet), en zet elk verschil bij de open punten.
 
 ## Ontdubbelen en verplaatsen
 
@@ -108,6 +115,7 @@ Bij sectie 4 houd je prijzen, termijnen en voorwaarden precies zoals ze ze geeft
 De oogst is een los bestand, `oogst.md`, met wat een kompasskill tegenkwam maar niet in zijn eigen document mocht opnemen. Zo gaat er niets verloren tussen de chats. De oogst geldt bij alle drie de startpunten: ook als je een nieuwe kaart opbouwt, uit materiaal of in gesprek, komt er vaak iets langs over haar klant, haar andere aanbod, haar stem, tools of plannen. Dat zet je in de oogst.
 
 - Aan het begin: heeft ze een `oogst.md`, neem dan uit het deel "Voor aanbodkaart" mee wat over dit aanbod gaat, en haal het eruit zodra het verwerkt is. Wat over een ander aanbod gaat en de andere delen laat je ongewijzigd staan.
+- Komt een stuk in de oogst uit een proefstuk voor de tone of voice, verwerk het dan niet, maar vraag of het weg mag (zie Proefstukken in kompasdocumenten.md).
 - Bij bijwerken vraag je altijd om `oogst.md`, ook als ze hem niet uit zichzelf meegeeft. Zeg welke stukken je eruit haalt voordat je ze gebruikt, want de oogst kan ouder zijn dan het document dat je bijwerkt. Vraag per stuk dat niet meer lijkt te kloppen of het nog geldt. Is het verouderd, haal het dan na haar akkoord uit de oogst zonder het te verwerken.
 - Onderweg: wat je in haar materiaal leest, wat ze in het gesprek vertelt of wat je weghaalt, en dat in een ander kompasdocument hoort, zet je in de oogst, letterlijk in haar woorden, onder het kopje van dat document (`## Voor klantprofiel (@kompas-klantprofiel)`, `## Voor de aanbodladder (@kompas-aanbodladder)`, enzovoort; welk document wat bevat staat in kompasdocumenten.md), met per stuk een H3 met waar het vandaan komt. Voor een ander aanbod gebruik je `## Voor aanbodkaart (@kompas-aanbodkaart)` met de naam van dat aanbod in de H3.
 - Niet elke vermelding is oogst. Noemt ze haar klant, een tool of ander aanbod terloops, dan blijft dat gewoon staan en gaat er niets naar de oogst. Oogst is alleen wat een ander document echt verder helpt: een feit, besluit, uitspraak of voorbeeld dat daar nog niet vanzelfsprekend staat.
@@ -122,18 +130,20 @@ Het persoonlijk profiel (`persoonlijk-profiel.md`), bedrijf & positionering (`be
 
 Loop het hele document één keer na voordat je het oplevert:
 
+- de regels Bijgewerkt en Kompasversie staan bovenaan, met de versie uit kompasdocumenten.md;
+- lessen, conclusies, stellingen of slotzinnen die zij niet zelf gaf;
 - lege onderdelen die wel gevuld hadden kunnen worden met wat ze zei of wat in haar materiaal stond;
 - vage formuleringen zonder voorbeeld of grens, zoals "in overleg", "snel" of "persoonlijke begeleiding" zonder invulling;
 - prijzen, termijnen, voorwaarden en data die niet precies zo in haar materiaal of in dit gesprek staan;
 - tegenspraak met elkaar of met bedrijf & positionering, vooral de naam en de zin onder Mijn aanbod in het kort, en hoe klanten met haar werken;
 - zinnen die letterlijk ook in bedrijf & positionering of het persoonlijk profiel staan. Haal ze niet zelf weg, maar noem ze als open punt en vraag of het hier vanuit dit aanbod gezegd kan worden;
-- letterlijk dezelfde zinnen op twee plekken in dit document;
+- letterlijk dezelfde zinnen op twee plekken in dit document, en een feit uit Voorwaarden, Zo ben ik bereikbaar of Wat er niet in zit dat bij een bezwaar of bij Wat het waard is opnieuw wordt uitgelegd. Laat bij het bezwaar alleen haar antwoord staan, of verwijs naar het kopje;
 - stukken die onder het verkeerde kopje staan;
 - onderwerpen die in een ander kompasdocument horen, volgens kompasdocumenten.md. Let vooral op wie haar klant in het algemeen is en hoe die praat (klantprofiel), hoe dit aanbod naar ander aanbod leidt (aanbodladder), lanceerdata en planning (kern), wat een klant over haar hele bedrijf gelooft of moet gaan geloven (klantprofiel), en inhoud over een ander aanbod (oogst voor die aanbodkaart). Hoort het in een ander basisdocument of de kern, stel dan voor het naar de oogst te verplaatsen en noem waar het thuishoort. Past het in een extra document, laat het dan staan en zet een kopie in de oogst;
-- meer dan vijf quotes, quotes over haar werk in het algemeen of over ander aanbod, en quotes zonder duidelijke afspraak over de naam;
+- meer dan vijf quotes zonder dat zij koos welke blijven, quotes over haar werk in het algemeen of over ander aanbod, en quotes zonder duidelijke afspraak over de naam;
 - bezwaren, voorbeelden, uitspraken of resultaten die niet uit haar materiaal of uit dit gesprek komen;
 - elk bezwaar of elke twijfel die ergens in haar materiaal genoemd wordt, ook terloops, bijvoorbeeld in een bijzin bij een quote. Elk staat in sectie 7 of is met haar akkoord weggelaten;
-- het materiaal, als ze dat heeft gegeven. Loop het blok voor blok na: elk blok staat in het document, in de oogst, of is met haar akkoord weggelaten. Wat nergens staat, leg je voor, per blok met waar het volgens jou hoort. Is een stuk in het document duidelijk korter of dunner dan in haar materiaal, noem dat dan en stel voor wat terug kan.
+- het materiaal, als ze dat heeft gegeven. Loop het blok voor blok na: elk blok staat in het document, in de oogst, of is met haar akkoord weggelaten. Wat nergens staat, leg je voor, per blok met waar het volgens jou hoort. Is een stuk in het document duidelijk korter of dunner dan in haar materiaal, uit de ik-vorm gevallen of in een vast patroon gezet, herstel het dan of leg het voor, met wat terug kan.
 
 Herstel wat je vindt en meld in twee regels wat je hebt aangepast.
 
@@ -145,11 +155,12 @@ Warm en direct. Je vraagt inhoudelijk door en blijft bij haar antwoord. Geen com
 
 - Meerdere vragen tegelijk stellen, ook niet verstopt in de open punten.
 - Verder gaan zonder akkoord op een sectie.
+- Een les, conclusie, stelling of afrondingszin voor haar formuleren. Staat alleen de ervaring in haar materiaal, vraag dan wat ze ervan vindt of leerde.
 - Zelf voorbeelden, resultaten, cijfers, prijzen, uitspraken, bezwaren, onderdelen of een naam voor het aanbod of de weggever bedenken.
 - Kunstmatige schaarste, kortingen of einddata opnemen die zij niet noemt.
 - Meer dan één aanbod in deze chat uitwerken.
 - De bestanden in references noemen of laten zien.
-- Zelf rondzoeken in mappen of tools die ze niet aanwees, of bestanden in een map zetten.
+- Zelf rondzoeken in mappen of tools die ze niet aanwees, of bestanden in een map zetten. Alleen haar Fundament in het project Fundamentbeheerder lees je zelf.
 - Aanpassingen aan deze skill of aan de werkwijze aanbieden. Geeft ze feedback op de werkwijze, erken die kort en ga verder.
 
 ## Afronden
@@ -167,4 +178,4 @@ Was dit een update, noem dan geen volgend document en vraag niet naar ander aanb
 |---|---|
 | `references/vragenbank.md` | Bij elke sectie: de vragen en wat een goed antwoord bevat |
 | `references/losse-input.md` | Als antwoorden ingesproken, rommelig of springend zijn |
-| `references/kompasdocumenten.md` | Om te bepalen in welk kompasdocument iets hoort, voor de oogst en bij het nalopen |
+| `references/kompasdocumenten.md` | Altijd, vanaf de start: de werkregels voor elke skill, de Kompasversie, in welk kompasdocument iets hoort, de oogst en het nalopen |

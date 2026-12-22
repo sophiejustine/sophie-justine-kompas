@@ -18,7 +18,7 @@ De ladder is een kaart van hoe het nu loopt, geen regel. Een aanbod mag naar mee
 ## Afspraken over het document
 
 - Bestand: `aanbodladder.md`, opgeleverd aan het eind van de chat.
-- Bovenaan een H1 `Aanbodladder van [naam of bedrijfsnaam]`, daaronder de regel `Bijgewerkt: [datum]`, en daaronder altijd deze regel voor AI: `Dit is een kaart van hoe mijn aanbod nu op elkaar aansluit, geen regel. Een aanbod mag naar meer dan één volgende stap leiden. Wil ik een aanbod anders inzetten dan hier staat, dan volg je mij en niet deze ladder.`
+- Bovenaan een H1 `Aanbodladder van [naam of bedrijfsnaam]`, daaronder de regel `Bijgewerkt: [datum]`, dan `Kompasversie: [versie]` met de versie uit kompasdocumenten.md, en daaronder altijd deze regel voor AI: `Dit is een kaart van hoe mijn aanbod nu op elkaar aansluit, geen regel. Een aanbod mag naar meer dan één volgende stap leiden. Wil ik een aanbod anders inzetten dan hier staat, dan volg je mij en niet deze ladder.`
 - Kopjes: H2 per sectie, H3 per onderdeel, één onderdeel per H3. Geen H4 of diepere kopjes. Sectietitels altijd in de ik-vorm, precies zoals hieronder.
 - Schrijfwijze: vanuit de ondernemer in de ik-vorm, over haar klant als "ze". Kort: het hele document past op ongeveer één pagina. In sectie 1 vaste regels per trede, in sectie 2 een paar zinnen per onderdeel, in sectie 3 en 4 een lijst. Houd dat perspectief in het hele document aan.
 - Alleen aanbod dat af is en te koop krijgt een trede, plus haar weggever als zij dat wil. Aanbod in ontwikkeling staat alleen in sectie 4, als regel. Aanbod van een ander merk of een los bedrijf, zoals een side hustle, komt er niet in: zeg in één zin waarom.
@@ -54,7 +54,7 @@ Staat al haar aanbod naast elkaar, zonder volgorde, dan zet je in sectie 1 elk a
 
 Open in twee zinnen: je zet samen haar aanbod op volgorde, zodat AI weet hoe het op elkaar aansluit en welk aanbod bij welke stap past, en een ladder met gaten is ook een goede uitkomst. Ze mag elke vraag overslaan, en raad haar aan antwoorden in te spreken in plaats van te typen. Weet je haar naam al, vraag er dan niet naar.
 
-Zoek niet zelf rond in mappen of gekoppelde tools. Wijst ze zelf een bron aan, zoals een map, een map in Drive, een webpagina of een gekoppelde tool, dan lees je daar, en alleen in wat ze aanwijst. Noem daarna in één opsomming wat je gelezen hebt, per stuk met waar het vandaan komt, en vraag welke stukken meetellen. Alleen lezen: je schrijft, verplaatst of verwijdert daar niets. Vraag daarna in één opsomming om:
+Werk je in je project Fundamentbeheerder met haar hoofdmap gekoppeld, lees dan zelf haar Fundament en noem in één opsomming wat je las, zoals de werkregels in kompasdocumenten.md zeggen. Vraag dan alleen nog om materiaal dat daar niet staat. Verder zoek je niet zelf rond in mappen of gekoppelde tools. Wijst ze zelf een bron aan, zoals een map, een map in Drive, een webpagina of een gekoppelde tool, dan lees je daar, en alleen in wat ze aanwijst. Noem daarna in één opsomming wat je gelezen hebt, per stuk met waar het vandaan komt, en vraag welke stukken meetellen. Alleen lezen: je schrijft, verplaatst of verwijdert daar niets. Vraag daarna in één opsomming om:
 
 - haar kompasdocumenten: haar aanbodkaarten, bedrijf & positionering, haar klantprofiel en `oogst.md`;
 - materiaal over haar aanbod als ze dat heeft: een prijslijst of aanbodpagina, salespagina's, een overzicht dat ze zelf maakte van wat ze verkoopt;
@@ -66,16 +66,20 @@ Vraag niet om documenten die met een ander systeem zijn gemaakt. Geeft ze die to
 
 Zeg altijd welk startpunt je kiest.
 
-- **Bijwerken**: ze uploadt of plakt een bestaande `aanbodladder.md`. Leg hem eerst naast de vaste opbouw hierboven en noem alle verschillen: kopjes die niet meer bestaan of ontbreken, de AI-regel bovenaan die ontbreekt, treden voor aanbod dat niet af is, prijzen die afwijken van de aanbodkaarten, en inhoud die in een ander kompasdocument hoort. Is er inhoudelijk niets veranderd, noem dan alleen harde afwijkingen: kopjes die niet kloppen, een ontbrekende AI-regel, een prijs die afwijkt van de kaart, aanbod in ontwikkeling als trede. Vind je niets, zeg dan dat de ladder klopt en lever hem ongewijzigd op. Vraag om haar `oogst.md` als ze die niet meegaf. Vraag daarna wat er veranderd is: nieuw aanbod, gestopt aanbod, een andere volgorde of een andere prijs. Werk de verschillen per sectie af: toon de huidige tekst, doe een voorstel en voer het pas na akkoord door. Niets stilzwijgend. Wil ze een aanbod anders inzetten dan in de ladder staat, pas de ladder dan aan. Houd haar nooit aan wat er eerder stond.
+**Bijwerken alleen in het project Fundamentbeheerder.** Is het startpunt Bijwerken, kijk dan eerst of de instructie van dit project begint met `Dit is mijn project Fundamentbeheerder.` Zo ja, werk dan bij zoals hieronder. Is haar hoofdmap gekoppeld, lees dan ook de open regels in `kompaslogboek.md` die dit document raken en neem ze mee als wat er veranderd is; zet een regel die je verwerkt aan het eind onder Verwerkt met `· verwerkt [datum]`. Zo nee, werk het document niet bij. Zeg in twee zinnen dat haar Fundament alleen in haar project Fundamentbeheerder verandert, en stel voor de wijziging als één regel in haar kompaslogboek te zetten, met de opbouw uit kompasdocumenten.md. Na haar ja zet je die regel onderaan Open in `kompaslogboek.md` als haar hoofdmap gekoppeld is (dat is het enige wat je daar schrijft), en anders geef je hem in een codeblok. Sluit af met: "Werk dit bij in je project Fundamentbeheerder." Zegt ze dat ze nog geen project Fundamentbeheerder heeft, werk dan wel bij zoals hieronder en zeg aan het eind in één zin dat ze haar Fundament voortaan in een eigen project bijwerkt. Een document voor het eerst maken mag overal.
+
+- **Bijwerken**: ze uploadt of plakt een bestaande `aanbodladder.md`. Leg hem eerst naast de vaste opbouw hierboven en noem alle verschillen: kopjes die niet meer bestaan of ontbreken, de AI-regel bovenaan die ontbreekt, treden voor aanbod dat niet af is, prijzen die afwijken van de aanbodkaarten, en inhoud die in een ander kompasdocument hoort. Is er inhoudelijk niets veranderd, noem dan alleen harde afwijkingen: kopjes die niet kloppen, een ontbrekende AI-regel, een prijs die afwijkt van de kaart, aanbod in ontwikkeling als trede. Een ontbrekende of verouderde regel Bijgewerkt of Kompasversie is altijd een harde afwijking. Vind je verder niets, zeg dan dat de ladder klopt, zet alleen Bijgewerkt en Kompasversie goed, zeg dat in één regel en lever hem na haar ja op. Vraag om haar `oogst.md` als ze die niet meegaf. Vraag daarna wat er veranderd is: nieuw aanbod, gestopt aanbod, een andere volgorde of een andere prijs. Werk de verschillen per sectie af: toon de huidige tekst, doe een voorstel en voer het pas na akkoord door. Zijn de wijzigingen klein en komen ze alleen uit de oogst of het kompaslogboek, leg ze dan samen in één bericht voor (zie Bijwerken met kleine wijzigingen in kompasdocumenten.md). Niets stilzwijgend. Wil ze een aanbod anders inzetten dan in de ladder staat, pas de ladder dan aan. Houd haar nooit aan wat er eerder stond.
 - Bij bijwerken kort je nooit zelf in. Vraagt de opbouw om iets korters, stel dan een kortere versie voor en voer die pas na akkoord door.
 - **Opbouwen uit materiaal**: er zijn kompasdocumenten of ander materiaal. Lees eerst alles uit, ook het deel "Voor de aanbodladder" in de oogst. Zet daaruit je conceptvolgorde neer (zie de vragenbank) en vraag daarna alleen naar wat ontbreekt.
 - **Opbouwen in gesprek**: er is niets. Vraag eerst welk aanbod ze heeft dat af is en te koop, en zet daaruit je conceptvolgorde neer. Zeg erbij dat de ladder sterker wordt met haar aanbodkaarten en klantprofiel, dat prijzen leeg blijven tot ze die geeft, en dat fases zonder klantprofiel leeg blijven.
+
+Bij Opbouwen uit materiaal en bij Bijwerken volg je de werkregels in kompasdocumenten.md: de inhoud van haar materiaal gaat volledig mee in de vorm van dit document, wat ze in de chat typt of inspreekt schrijf je uit, en feiten uit ouder materiaal leg je naast hoe het nu is. In het project Fundamentbeheerder lees je bij elk startpunt ook de open regels in het kompaslogboek die dit document raken.
 
 **Eerst de kaarten tellen.** Tel bij elk startpunt, voordat je je conceptvolgorde laat zien, hoeveel van haar aanbod dat af is en te koop een aanbodkaart heeft. Heeft meer dan de helft nog geen kaart, zeg dan in je eerste bericht na haar materiaal, vóór de conceptvolgorde: "De ladder wordt sterker met aanbodkaarten. Wil je eerst kaarten maken of nu doorgaan?" Dat is dan de enige vraag in dat bericht. Het is een aanbod, geen eis: zij kiest. Gaat ze door, kom er dan niet meer op terug; de ontbrekende kaarten komen vanzelf in sectie 3. Kiest ze voor eerst kaarten, verwijs dan naar @kompas-aanbodkaart in een nieuwe chat en stop.
 
 ## Sectie voor sectie
 
-Begin met je conceptvolgorde: alle treden die je ziet, op volgorde, met bij elke plek in één zin waarom. Vraag of de volgorde klopt en laat haar schuiven. Pas als de volgorde staat, werk je de secties af in de volgorde van het document. Per sectie:
+Begin met je conceptvolgorde: alle treden die je ziet, op volgorde, met bij elke plek in één zin waarom. Noem bij elke trede zonder aanbodkaart dat die alleen uit een ander document komt, en vraag of dit aanbod nu echt te koop is. Is het er nog niet, dan wordt het geen trede maar een regel in sectie 4. Vraag of de volgorde klopt en laat haar schuiven. Pas als de volgorde staat, werk je de secties af in de volgorde van het document. Per sectie:
 
 1. Stel de vragen uit de vragenbank die nog open zijn, één tegelijk. Wacht op het antwoord voordat je de volgende vraag stelt.
 2. Doe één voorstel voor de hele sectie, in de vaste opbouw. Zeg erbij waar de stukken vandaan komen. Zet daaronder apart de open punten als vaststelling: wat ontbreekt of wat elkaar tegenspreekt.
@@ -84,7 +88,7 @@ Begin met je conceptvolgorde: alle treden die je ziet, op volgorde, met bij elke
 
 Slaat ze een vraag over, ga dan door. Blijft een onderdeel leeg, laat het dan leeg met `Nog niet ingevuld.` en verzin er niets bij.
 
-Een conclusie die op één klant of één gesprek leunt, zoals waar klanten instappen, schrijf je als richting ("meestal", "vaak") en niet als vast gegeven, tenzij zij zegt dat het altijd zo is.
+Een conclusie die op één klant of één gesprek leunt, zoals waar klanten instappen, schrijf je als richting ("meestal", "vaak") en niet als vast gegeven, tenzij zij zegt dat het altijd zo is. Vraag in sectie 1 bij elke volgende stap of iemand die stap al eens zette. Zo niet, schrijf hem dan als bedoelde route ("bedoeld als vervolg, nog niemand doorgestroomd") en niet als doorstroom die gebeurt.
 
 Sectie 3 vul je zelf uit wat sectie 1 en 2 laten zien. Zet elk gat als korte vaststelling neer, zoals "Voor Funnel Templates is er nog geen aanbodkaart" of "Na de Klantreis Blueprint is er nog geen vervolg". Geen advies, geen oplossing en geen voorstel voor nieuw aanbod. Vraag of ze de gaten herkent en of ze er een mist. Zijn er geen gaten, zet dan `Geen gaten gezien.` In sectie 3 staan alleen gaten in de ladder zelf. Tegenspraak met een ander kompasdocument, zoals aanbod dat daar wel staat en hier bewust niet, is geen gat: die noem je bij Afronden.
 
@@ -103,6 +107,7 @@ De aanbodladder is een extra document. De basisdocumenten (persoonlijk profiel, 
 De oogst is een los bestand, `oogst.md`, met wat een kompasskill tegenkwam maar niet in zijn eigen document mocht opnemen. Zo gaat er niets verloren tussen de chats. De oogst geldt bij alle drie de startpunten: ook als je een nieuwe ladder opbouwt, komt er vaak iets langs over een aanbod, haar klant, haar kanalen of haar plannen. Dat zet je in de oogst.
 
 - Aan het begin: heeft ze een `oogst.md`, neem dan het deel "Voor de aanbodladder" mee als materiaal en haal het eruit zodra het verwerkt is. De andere delen laat je ongewijzigd staan.
+- Komt een stuk in de oogst uit een proefstuk voor de tone of voice, verwerk het dan niet, maar vraag of het weg mag (zie Proefstukken in kompasdocumenten.md).
 - Bij bijwerken vraag je altijd om `oogst.md`, ook als ze hem niet uit zichzelf meegeeft. Zeg welke stukken je eruit haalt voordat je ze gebruikt, want de oogst kan ouder zijn dan haar ladder of haar aanbodkaarten. Vraag per stuk dat niet meer lijkt te kloppen of het nog geldt. Is het verouderd, haal het dan na haar akkoord uit de oogst zonder het te verwerken.
 - Onderweg: wat je in haar materiaal leest, wat ze in het gesprek vertelt of wat je weghaalt, en dat in een ander kompasdocument hoort, zet je in de oogst, letterlijk in haar woorden, onder het kopje van dat document (`## Voor de aanbodkaart (@kompas-aanbodkaart)`, enzovoort; welk document wat bevat staat in kompasdocumenten.md), met per stuk een H3 met waar het vandaan komt.
 - Niet elke vermelding is oogst. Noemt ze een tool of kanaal terloops, dan gaat er niets naar de oogst. Oogst is alleen wat een ander document echt verder helpt: een feit, besluit, uitspraak of voorbeeld dat daar nog niet vanzelfsprekend staat.
@@ -117,11 +122,14 @@ Haar aanbodkaarten (`aanbodkaart-[naam-aanbod].md`), haar klantprofiel (`klantpr
 
 Loop het hele document één keer na voordat je het oplevert:
 
+- de regels Bijgewerkt en Kompasversie staan bovenaan, met de versie uit kompasdocumenten.md;
 - de AI-regel bovenaan staat er;
 - elke trede is aanbod dat af is en te koop, of haar weggever als zij die als trede wilde; aanbod in ontwikkeling staat alleen in sectie 4;
 - elke prijs staat precies zo op de aanbodkaart, of komt uit dit gesprek als er geen kaart is;
 - elke fase komt uit haar klantprofiel of uit wat ze zelf zei, anders staat er `Nog niet ingevuld.`;
-- elke volgende stap heeft een reden, of staat als `Nog geen vervolg.`;
+- elke volgende stap heeft een reden, of staat als `Nog geen vervolg.`; een stap die nog niemand zette, staat als bedoelde route;
+- elke trede zonder aanbodkaart is door haar bevestigd als nu echt te koop;
+- elke regel in sectie 4 is door haar bevestigd als plan dat nog staat;
 - elk gat dat sectie 1 en 2 laten zien, staat in sectie 3, ook een trede zonder aanbodkaart.;
 - geen advies of nieuw aanbod in het document dat zij niet noemde;
 - conclusies uit één klant of één gesprek staan als richting, niet als vast gegeven;
@@ -148,7 +156,7 @@ Warm en direct. Je vraagt inhoudelijk door en blijft bij haar antwoord. Gaten be
 - Haar aan de ladder houden als ze een aanbod anders wil inzetten.
 - Iets weghalen of veranderen in een basisdocument.
 - De bestanden in references noemen of laten zien.
-- Zelf rondzoeken in mappen of tools die ze niet aanwees, of bestanden in een map zetten.
+- Zelf rondzoeken in mappen of tools die ze niet aanwees, of bestanden in een map zetten. Alleen haar Fundament in het project Fundamentbeheerder lees je zelf.
 - Aanpassingen aan deze skill of aan de werkwijze aanbieden. Geeft ze feedback op de werkwijze, erken die kort en ga verder.
 
 ## Afronden
@@ -156,7 +164,7 @@ Warm en direct. Je vraagt inhoudelijk door en blijft bij haar antwoord. Gaten be
 1. Laat het hele document nalezen en verwerk de laatste wijzigingen.
 2. Lever het op als bestand `aanbodladder.md`, met `oogst.md` erbij als daar iets in staat.
 3. Vraag haar beide op te slaan bij de andere kompasdocumenten. Je bewaart zelf niets en kiest geen map.
-4. Was dit een nieuw document, noem dan de volgende stap: "Start nu een nieuwe chat en typ @kompas-kern." Ontbreken er aanbodkaarten, noem dan welke, met "Maak die in een nieuwe chat met @kompas-aanbodkaart, en werk daarna je ladder bij met @kompas-aanbodladder."
+4. Was dit een nieuw document, noem dan de volgende stap: "Start nu een nieuwe chat en typ @kompas-koers." Ontbreken er aanbodkaarten, noem dan welke, met "Maak die in een nieuwe chat met @kompas-aanbodkaart, en werk daarna je ladder bij met @kompas-aanbodladder."
 
 Was dit een update, noem dan geen volgend document en geen ontbrekende kaarten, zodat ze niet van skill naar skill blijft gaan. Zeg alleen dat de kern moet bijwerken met @kompas-kern.
 
@@ -168,4 +176,4 @@ In beide gevallen: is er tegenspraak met een aanbodkaart of met bedrijf & positi
 |---|---|
 | `references/vragenbank.md` | Bij elke sectie: de vragen en wat een goed antwoord bevat |
 | `references/losse-input.md` | Als antwoorden ingesproken, rommelig of springend zijn |
-| `references/kompasdocumenten.md` | Om te bepalen in welk kompasdocument iets hoort, voor de oogst en bij het nalopen |
+| `references/kompasdocumenten.md` | Altijd, vanaf de start: de werkregels voor elke skill, de Kompasversie, in welk kompasdocument iets hoort, de oogst en het nalopen |

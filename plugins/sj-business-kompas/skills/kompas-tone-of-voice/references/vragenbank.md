@@ -2,21 +2,19 @@
 
 Per sectie: wat de sectie oplevert, de hoofdvragen, waar je bij de analyse op let en wat een goede regel is. De vragen zijn een checklist van wat je moet weten, geen script. Stel ze één voor één, in je eigen woorden, afgestemd op wat je al weet uit de kompasdocumenten, de oogst en haar teksten. Wat al duidelijk uit haar teksten blijkt, vraag je niet.
 
-Een goede regel heeft altijd een grens of getal en een echt voorbeeld: een letterlijke zin uit haar eigen tekst, of een voor-en-na-paar uit de schrijfronde. "Ik schrijf informeel" is geen regel. "Ik schrijf in de je-vorm en gebruik spreektaal als 'gewoon' en 'even', ook in mails aan nieuwe klanten" wel.
+Een goede regel is uit te voeren zonder interpretatie: hij heeft altijd een grens, getal of situatie en een echt voorbeeld, zonder vage maat ("spaarzaam", "af en toe", "vaak") en zonder twijfel ("ik denk"): een letterlijke zin uit haar eigen tekst, of een voor-en-na-paar uit de schrijfronde. "Ik schrijf informeel" is geen regel. "Ik schrijf in de je-vorm en gebruik spreektaal als 'gewoon' en 'even', ook in mails aan nieuwe klanten" wel.
 
 ## 1. Hoe ik klink
 
-Levert op: waaraan je haar herkent, hoe formeel ze is en of ze schrijft zoals ze praat, hoe ze haar lezer aanspreekt en zich tot haar verhoudt, hoeveel humor, hoe confronterend en hoe persoonlijk, hoe concreet, en wat de lezer moet voelen.
+Levert op (waaraan je haar herkent en wat de lezer moet voelen vraag je niet, die leg je voor met citaten): waaraan je haar herkent, hoe formeel ze is en of ze schrijft zoals ze praat, hoe ze haar lezer aanspreekt en zich tot haar verhoudt, hoeveel humor, hoe confronterend en hoe persoonlijk, hoe concreet, en wat de lezer moet voelen.
 
 - Hoe spreek je je lezer aan, en hoe schrijf je over je klant: je of u, in de vrouwelijke vorm of neutraal?
-- Iemand leest een tekst van jou zonder je naam erboven. Waaraan herkent ze jou?
 - Hoe confronterend mag je zijn, en hoe persoonlijk? Waar ligt de grens?
 - Alleen als ze transcripten of spraakmemo's heeft: schrijf je zoals je praat, of wijkt je schrijven daar bewust van af? Opties: zoals ik praat, het wijkt af, of van allebei een beetje. Bij een beetje vraag je door wat ze wel uit haar praten wil overnemen.
-- Wat moet je lezer voelen als ze klaar is met lezen?
 
-Let bij de analyse op: waaraan je haar tekst herkent zonder naam erboven, je of u, spreektaal of nette taal, hoe ze over haar klant schrijft (zij, je, jullie, ondernemers), of ze schrijft als gelijke, als gids of als expert, hoeveel humor en wat voor humor (droog, zelfspot, overdrijving), hoe direct ze iets benoemt dat niet goed gaat, hoeveel ze over zichzelf en haar leven deelt, hoe ze over zichzelf vertelt (wat ze toegeeft, hoe ze zichzelf als expert neerzet, of en waar ze zelfspot gebruikt, hoe ze zichzelf relativeert), hoe concreet ze is (algemene woorden of precieze situaties, momenten en details die je ziet of voelt), en of dat per soort tekst of onderwerp verschilt.
+Let bij de analyse op: waaraan je haar tekst herkent zonder naam erboven (dat vraag je niet, je legt het haar voor met citaten, zie stap 2 van de skill), je of u, spreektaal of nette taal, hoe ze over haar klant schrijft (zij, je, jullie, ondernemers), of ze schrijft als gelijke, als gids of als expert, hoeveel humor en wat voor humor (droog, zelfspot, overdrijving), hoe direct ze iets benoemt dat niet goed gaat, hoeveel ze over zichzelf en haar leven deelt, hoe ze over zichzelf vertelt (wat ze toegeeft, hoe ze zichzelf als expert neerzet, of en waar ze zelfspot gebruikt, hoe ze zichzelf relativeert), hoe concreet ze is (algemene woorden of precieze situaties, momenten en details die je ziet of voelt), en of dat per soort tekst of onderwerp verschilt.
 
-Goede regel: een grens met een voorbeeld, zoals hoe ver ze gaat in confronteren. Bij Waaraan je mij herkent een paar dingen in haar woorden, elk met waar je het in een tekst aan ziet: "nuchter" alleen is geen regel. Haar keuze over schrijven en praten komt als regel onder Hoe formeel ik schrijf, in haar woorden. Wat haar klant raakt en afstoot (klantprofiel, oogst) is input voor Wat mijn lezer moet voelen, geen stijlregel.
+Goede regel: een grens met een voorbeeld, zoals hoe ver ze gaat in confronteren. Bij Waaraan je mij herkent drie tot vijf dingen die jij in haar teksten zag en zij bevestigde, in de woorden die zij erbij koos, elk met een letterlijke zin waar je het aan ziet: "nuchter" alleen is geen regel. Haar keuze over schrijven en praten komt als regel onder Hoe formeel ik schrijf, in haar woorden. Wat haar klant raakt en afstoot (klantprofiel, oogst) is input voor Wat mijn lezer moet voelen, geen stijlregel.
 
 ## 2. Mijn zinnen en opbouw
 
@@ -60,27 +58,28 @@ Levert op: woorden, zinnen en constructies die ze nooit gebruikt, en de AI-patro
 - Welke verkooptaal past niet bij jou?
 - Na de analyse: dit doet AI vaak, en het staat nergens in jouw teksten. Moet het op je nooit-lijst? Leg een paar concrete kandidaten voor, één vraag tegelijk.
 
-Let bij de analyse op: wat nergens in haar teksten staat maar wat AI vaak schrijft, en wat ze in de schrijfronde uit jouw proefstukken haalt. Wat ze nooit wil zien, komt uit haar eigen antwoord, uit de kandidaten die ze bevestigt en uit haar correcties, nooit uit een stemgids van elders.
+Let bij de analyse op: wat nergens in haar teksten staat maar wat AI vaak schrijft, en wat ze in de schrijfronde uit jouw proefstukken haalt. Wat ze nooit wil zien, komt uit haar eigen antwoord, uit de kandidaten die ze bevestigt en uit haar correcties, nooit uit een stemgids van elders. Een nooit-lijst die ze zelf bijhield, leg je punt voor punt voor. Leg elk woord naast haar eigen teksten: komt het daar vaak in voor, dan hoort het niet op de nooit-lijst, ook niet als een oude lijst het verbiedt. Zeg hoe vaak je het telde en vraag of het juist vaker mag dan nu.
 
 Startlijst, om voor te leggen en nooit zonder haar keuze over te nemen:
 
 1. Gedachtestreepjes (— of –) als leesteken. In plaats daarvan een komma, een punt of een dubbele punt.
-2. "Niet X, maar Y" en "geen X, geen Y, gewoon Z" als trucje, vaker dan één keer per tekst.
+2. Nooit vaker dan één keer per tekst: "Niet X, maar Y" en "geen X, geen Y, gewoon Z". In plaats daarvan zeg je gewoon Y.
 3. Openers die vertrouwelijkheid faken: "eerlijk gezegd", "even eerlijk", "Want eerlijk?".
 4. Rijtjes van drie als vast ritme: drie bijvoeglijke naamwoorden of drie zinsdelen achter elkaar.
 5. Korte brokjes zonder werkwoord achter elkaar, die als ondertitel klinken.
 6. Een slotzin die samenvat of uitlegt wat er al stond.
-7. Opgeblazen woorden als cruciaal, essentieel, naadloos, krachtig of baanbrekend.
+7. Opgeblazen woorden. In plaats daarvan een gewoon woord: cruciaal of essentieel wordt belangrijk of nodig, naadloos wordt soepel of zonder gedoe, krachtig wordt sterk of wat het precies doet, baanbrekend wordt nieuw.
 8. Engelse hoofdletters in een kop (Zo Pak Je Het Aan). In het Nederlands krijgt alleen het eerste woord een hoofdletter.
 9. Gespeeld enthousiasme, zoals "Wat een goede vraag!" of "Wat gaaf dat je dit vraagt!".
 10. Gespeeld meeleven, zoals "Ik snap hoe frustrerend dat moet zijn", zonder dat er iets concreets op volgt.
 11. Zinnen die alleen een overgang zijn, zoals "Daarnaast is het belangrijk om …", en chatbot-restjes als "Ik hoop dat dit helpt", "Laat het me weten" of "[naam]".
 
-Goede regel: letterlijke woorden en constructies, met een voor-en-na-paar als ze iets uit een proefstuk haalde, en met wat ze in plaats daarvan schrijft als dat uit haar correctie of haar teksten blijkt. Een alternatief bedenk je niet zelf. Een woordenlijst die ze zelf noemt, mag zonder voorbeeld. Welke claims en verkooptechnieken niet passen, hoort in de kern: hier staat alleen de taal.
+Goede regel: letterlijke woorden en constructies, met een voor-en-na-paar als ze iets uit een proefstuk haalde, en bij elk woord, of elke groep woorden met dezelfde reden, waarom niet en wat ze in plaats daarvan schrijft. Dat alternatief komt uit haar correctie, uit haar teksten of uit deze startlijst als zij het kiest; verder bedenk je het niet zelf, je vraagt het. Een regel onder Wat ik nooit schrijf is echt nooit: mag iets een keer, schrijf dan "nooit vaker dan …". Een woordenlijst die ze zelf noemt, mag zonder voorbeeld. Onder AI-patronen die ik niet wil zien mag het voorbeeld alleen een voor-zin zijn, als zij die zelf afkeurt en geen na-versie wil. Welke claims en verkooptechnieken niet passen, hoort in de kern: hier staat alleen de taal.
 
 ## Zo vraag je door
 
 - Haak in op haar teksten: "In je mails sluit je steeds af met een vraag, in je posts nooit. Is dat bewust?"
 - Wat al in het gesprek, de documenten, de oogst of haar teksten staat, vraag je niet nog een keer.
+- Vraag nooit koud naar iets wat je zelf uit haar teksten kunt halen, zoals waaraan een lezer haar herkent of wat haar lezer moet voelen. Leg voor wat je ziet, met een citaat, en vraag of het klopt.
 - Is een antwoord vaag, vraag dan naar een tekst: "Welke zin uit een van je eigen teksten klinkt het meest als jij?"
 - Is een antwoord ingesproken of rommelig, werk dan volgens losse-input.md.

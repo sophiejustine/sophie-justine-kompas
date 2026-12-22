@@ -11,7 +11,7 @@ Levert op: haar bedrijf, haar rol en hoe klanten met haar werken, met bovenaan h
 - Hoe werken klanten met je: wat neem jij over en wat blijft bij hen?
 - Welk aanbod heb je nu, en wat is elk in één zin?
 
-Goed antwoord: een belofte die een klant snapt zonder uitleg, een rolverdeling met concrete taken, en al het aanbod bij naam met één zin, ook wat nog in ontwikkeling is. Prijzen, voorwaarden en volgorde hoeven hier niet.
+Goed antwoord: een belofte die een klant snapt zonder uitleg, uitgeschreven uit wat ze zei en niet woord voor woord overgenomen, als twee of drie varianten met je aanbeveling, een rolverdeling met concrete taken, en al het aanbod bij naam met één zin, ook wat nog in ontwikkeling is. Prijzen, voorwaarden en volgorde hoeven hier niet.
 
 ## 2. Waar mijn bedrijf naartoe wil
 
@@ -40,7 +40,7 @@ Levert op: haar positionering, in deze volgorde: de alternatieven, wat ze anders
 - Waarom kan een klant erop vertrouwen dat jij dat waarmaakt? Denk aan ervaring, resultaten of wat je zelf hebt opgebouwd.
 - Als een klant je aanbeveelt bij een vriendin, wat zegt ze dan letterlijk over jou? Bijvoorbeeld: "Zij is een soort …"
 
-Goed antwoord: echte alternatieven bij naam, verschillen die een klant kan nagaan, en een categorie die mensen meteen snappen, in de woorden die anderen echt gebruiken. Levert de vraag naar wat een klant over haar zegt te weinig op, vraag dan door: "Als iemand jou zoekt maar je naam niet weet, wat typt ze dan in Google?" Past het hokje waarin mensen haar stoppen niet, zet dan ook op papier waarin ze anders is. Voor wie het het meest oplevert komt hier kort, met een verwijzing naar het klantprofiel. Trends alleen als ze die zelf noemt. Resultaten en cijfers alleen zoals zij ze geeft. Klantquotes over haar werk in het algemeen horen hier, letterlijk; quotes over één aanbod gaan naar de oogst voor de aanbodkaart.
+Goed antwoord: echte alternatieven bij naam, verschillen die een klant kan nagaan, en een categorie die mensen meteen snappen, in de woorden die anderen echt gebruiken. Levert de vraag naar wat een klant over haar zegt te weinig op, vraag dan door: "Als iemand jou zoekt maar je naam niet weet, wat typt ze dan in Google?" Past het hokje waarin mensen haar stoppen niet, zet dan ook op papier waarin ze anders is. Voor wie het het meest oplevert komt hier kort, met een verwijzing naar het klantprofiel. Trends alleen als ze die zelf noemt. Resultaten en cijfers alleen zoals zij ze geeft. Klantquotes over haar werk in het algemeen horen hier, letterlijk; quotes over één aanbod gaan naar de oogst voor de aanbodkaart. Noemt ze een concurrent die ze als gelijke ziet, zet die dan onder Waar klanten mij plaatsen, als gelijke en nooit als tegenstander. Vraag of de naam erin mag.
 
 ## 5. Hoe ik werk: mijn methode
 
@@ -61,7 +61,7 @@ Levert op: drie tot vijf stellingen die ze altijd verdedigt, de aanpak in haar m
 - Welke aanpak in je markt vind je schadelijk voor je klanten, en wat gaat er daardoor mis?
 - Waar zet je je juist níet tegen af, ook al denken mensen dat misschien?
 
-Goed antwoord: elke stelling als een zin die je kunt citeren. De tegenstander is altijd een aanpak, nooit een persoon of een bedrijf bij naam.
+Goed antwoord: elke stelling als een zin die je kunt citeren, in haar woorden. Een stelling formuleer je niet voor haar: staat in haar materiaal alleen een ervaring of een voorbeeld, vraag dan wat ze daarover vindt. Zegt ze het in de chat, schrijf het dan uit en geef twee of drie varianten met je aanbeveling. De tegenstander is altijd een aanpak, nooit een persoon of een bedrijf bij naam.
 
 ## Zo vraag je door
 
