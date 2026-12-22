@@ -63,7 +63,7 @@ Wat ze voor de tone of voice als proefstuk schrijft of herschrijft, is stijl en 
 
 ## Kompasversie
 
-Deze versie van het Business Kompas: 1.5.1.
+Deze versie van het Business Kompas: 1.5.2.
 
 Elk kompasdocument en de kern hebben direct onder `Bijgewerkt: [datum]` de regel `Kompasversie: [versie]`. Een skill zet daar bij maken en bij bijwerken de versie hierboven neer, ook als er inhoudelijk niets veranderde, en ook bij Opbouwen. Zo ziet de maandronde met welke versie een document voor het laatst is opgesteld, en of er sindsdien iets in de opbouw of de regels van dat document is veranderd. Staat de regel er niet, dan is het document gemaakt met een versie van voor 1.4.0. Een losse zin die de maandronde aanpast, verandert de Kompasversie niet.
 

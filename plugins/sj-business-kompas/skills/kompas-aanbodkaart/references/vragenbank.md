@@ -74,7 +74,7 @@ Levert op: de bezwaren met haar antwoorden, en waarom juist deze vorm.
 - Wat houdt mensen tegen om ja te zeggen, en wat zeg jij dan terug?
 - Waarom is juist deze vorm de goede, en niet zelf doen, een cursus of iets goedkopers?
 
-Goed antwoord: het bezwaar in de woorden van de klant, het antwoord in haar woorden. Geen bezwaren die zij niet noemde. Staat een feit al in Voorwaarden, Zo ben ik bereikbaar of Wat er niet in zit, laat bij het bezwaar dan alleen haar antwoord staan of verwijs naar het kopje. Een bezwaar herhaalt geen voorwaarde woord voor woord. Wat een klant over haar hele bedrijf gelooft of moet gaan geloven, gaat naar de oogst voor het klantprofiel.
+Goed antwoord: het bezwaar in de woorden van de klant, het antwoord in haar woorden. Geen bezwaren die zij niet noemde. Staat een feit al in Voorwaarden, Zo ben ik bereikbaar of Wat er niet in zit, leg het bij het bezwaar dan niet opnieuw uit. Is haar antwoord zonder dat feit geen antwoord meer, noem het dan kort en verwijs voor de rest naar het kopje. Alleen een verwijzing is geen antwoord. Een bezwaar herhaalt geen voorwaarde woord voor woord. Wat een klant over haar hele bedrijf gelooft of moet gaan geloven, gaat naar de oogst voor het klantprofiel.
 
 ## Zo vraag je door
 
